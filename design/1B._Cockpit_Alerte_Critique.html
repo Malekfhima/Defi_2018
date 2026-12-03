@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="fr" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAMIB-1 // Alerte Critique</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6dd29bcf59db0627===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-background': '#F8FAFC',
+        'light-on-background': '#090D16',
+        'light-surface': '#F8FAFC',
+        'light-on-surface': '#090D16',
+        'light-surface-container': '#FFFFFF',
+        'light-on-surface-container': '#090D16',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#334155',
+        'light-outline': '#94A3B8',
+        'light-outline-strong': '#090D16',
+        'light-primary': '#00687A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D8F6FF',
+        'light-on-primary-container': '#003640',
+        'light-success': '#006C49',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#BEFFDB',
+        'light-on-success-container': '#003824',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDDB8',
+        'light-on-warning-container': '#2A1700',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-background': '#090D16',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#090D16',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-container': '#131B2E',
+        'dark-on-surface-container': '#F8FAFC',
+        'dark-surface-container-high': '#1B263F',
+        'dark-on-surface-variant': '#94A3B8',
+        'dark-outline': '#243049',
+        'dark-outline-strong': '#36476B',
+        'dark-primary': '#06B6D4',
+        'dark-on-primary': '#090D16',
+        'dark-primary-container': '#003640',
+        'dark-on-primary-container': '#ACEDFF',
+        'dark-success': '#10B981',
+        'dark-on-success': '#090D16',
+        'dark-success-container': '#003824',
+        'dark-on-success-container': '#6FFBBE',
+        'dark-warning': '#F59E0B',
+        'dark-on-warning': '#090D16',
+        'dark-warning-container': '#472A00',
+        'dark-on-warning-container': '#FFDDB8',
+        'dark-error': '#EF4444',
+        'dark-on-error': '#090D16',
+        'dark-error-container': '#410002',
+        'dark-on-error-container': '#FFB4AB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.0px', fontWeight: '700' }],
+        'mono-xl': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-lg': ['22px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'alert-pulse': '1800ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'alert-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'alert-pulse': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @keyframes vitalPulse {
+      0%, 100% { box-shadow: 0 0 0 1px #EF4444, 0 0 16px rgba(239, 68, 68, 0.35); }
+      50% { box-shadow: 0 0 0 2px #EF4444, 0 0 28px rgba(239, 68, 68, 0.6); }
+    }
+    .vital-halo { animation: vitalPulse 1.8s ease-in-out infinite; }
+    body[data-mode="low-load"] [data-secondary-telemetry] { display: none !important; }
+  </style>
+</head>
+<body data-mode="dark" class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body min-h-screen antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Global Status Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container dark:bg-dark-surface-container border-b border-light-outline dark:border-dark-outline px-gutter-lg py-gutter-sm">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-light-error dark:bg-dark-error" aria-hidden="true"></span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface dark:text-dark-on-surface">NAMIB-1</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-on-primary-container dark:text-dark-on-primary-container px-2 py-0.5 rounded-sm bg-light-primary-container dark:bg-dark-primary-container border border-light-primary dark:border-dark-primary">SAT • 1.1s</span>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface dark:text-dark-on-surface">15:08</span>
+            <div class="flex items-center gap-1 text-light-warning dark:text-dark-warning">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">battery_4_bar</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">78%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mode Switcher: Sombre / Light / Épuré -->
+        <div class="grid grid-cols-3 gap-gutter-sm" role="group" aria-label="Modes d&#39;affichage cockpit">
+          <button type="button" data-mode-btn="dark" onclick="setDisplayMode(&#39;dark&#39;)" class="min-h-12 px-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label flex items-center justify-center gap-1.5 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dark_mode</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">SOMBRE</span>
+          </button>
+          <button type="button" data-mode-btn="light" onclick="setDisplayMode(&#39;light&#39;)" class="min-h-12 px-2 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface font-label flex items-center justify-center gap-1.5 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">wb_sunny</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">LIGHT</span>
+          </button>
+          <button type="button" data-mode-btn="low-load" onclick="setDisplayMode(&#39;low-load&#39;)" class="min-h-12 px-2 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface font-label flex items-center justify-center gap-1.5 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility_off</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">ÉPURÉ</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 w-full max-w-6xl mx-auto px-page-margin py-gutter-lg pb-28 grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Left / Primary Column -->
+      <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+        <!-- Critical Alert Banner (Pulsing Coral-Red Halo) -->
+        <section aria-label="Alerte vitale critique" class="flex flex-col gap-gutter-md">
+          <article data-component-id="banner-critical" data-component-type="banner" data-component-variant="error" class="vital-halo bg-light-error-container dark:bg-dark-error-container border-2 border-light-error dark:border-dark-error rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-[32px] text-light-error dark:text-dark-error shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">warning</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-error-container dark:text-dark-error">ALERTE VITALE • COUP DE CHALEUR</span>
+                <h1 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase text-light-on-error-container dark:text-dark-on-error-container">SOL +70°C / AIR +47°C — REPORTER LE DÉPART</h1>
+              </div>
+            </div>
+            <footer>
+              <button type="button" class="min-h-12 w-full px-4 py-3 rounded bg-light-error dark:bg-dark-error text-light-on-error dark:text-dark-on-error font-label uppercase inline-flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shield</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">ACTIVER PROTOCOLE ABRI THERMIQUE</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Sentinel Hazard Alert -->
+          <article data-component-id="banner-warning" data-component-type="banner" data-component-variant="warning" class="bg-light-warning-container dark:bg-dark-warning-container border border-light-warning dark:border-dark-warning rounded-md p-gutter-md flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-[26px] text-light-warning dark:text-dark-warning shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">radar</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-warning-container dark:text-dark-warning">SENTINELLE CH2019 • MENACE FAUNE</span>
+              <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-warning-container dark:text-dark-on-warning-container">Serpent détecté à 12m Nord — RESTER EN ZONE SÛRE</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Environmental Telemetry 2x2 Grid (Extreme Values) -->
+        <section data-secondary-telemetry aria-label="Télémétrie environnementale critique" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">TÉLÉMÉTRIE ENVIRONNEMENTALE</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-error dark:text-dark-error">SEUIL DÉPASSÉ</span>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <!-- Ground Temp +70°C -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container dark:bg-dark-surface-container border border-light-error dark:border-dark-error rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-1">
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[18px] text-light-error dark:text-dark-error" aria-hidden="true">landscape</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">SOL</span>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-error dark:text-dark-error">CRITIQUE</span>
+              </header>
+              <div class="flex items-baseline justify-between gap-1">
+                <span data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-error dark:text-dark-error">+70°C</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-error dark:text-dark-error">+6°C</span>
+              </div>
+            </article>
+
+            <!-- Air Temp +47°C -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container dark:bg-dark-surface-container border border-light-error dark:border-dark-error rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-1">
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[18px] text-light-error dark:text-dark-error" aria-hidden="true">thermostat</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">AIR</span>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-error dark:text-dark-error">CRITIQUE</span>
+              </header>
+              <div class="flex items-baseline justify-between gap-1">
+                <span data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-error dark:text-dark-error">+47°C</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-error dark:text-dark-error">+4°C</span>
+              </div>
+            </article>
+
+            <!-- Humidity 8% -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container dark:bg-dark-surface-container border border-light-warning dark:border-dark-warning rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-1">
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[18px] text-light-warning dark:text-dark-warning" aria-hidden="true">humidity_low</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">HYGRO.</span>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-warning dark:text-dark-warning">ATTENTION</span>
+              </header>
+              <div class="flex items-baseline justify-between gap-1">
+                <span data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-warning dark:text-dark-warning">8%</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-warning dark:text-dark-warning">-4%</span>
+              </div>
+            </article>
+
+            <!-- Wind 35 km/h SO -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container dark:bg-dark-surface-container border border-light-warning dark:border-dark-warning rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-1">
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[18px] text-light-warning dark:text-dark-warning" aria-hidden="true">air</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">VENT</span>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-warning dark:text-dark-warning">RAFALES</span>
+              </header>
+              <div class="flex items-baseline justify-between gap-1">
+                <span data-design-text-token="mono-lg" class="font-mono text-mono-lg tabular-nums text-light-warning dark:text-dark-warning">35 km/h</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-primary dark:text-dark-primary">SO</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Navigation & GPS Radar Module with Threat Marker -->
+        <section data-secondary-telemetry aria-label="Navigation et radar GPS">
+          <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary" aria-hidden="true">explore</span>
+                <h2 data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">RADAR GPS</h2>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums text-light-primary dark:text-dark-primary">24°38&#39;12&#34;S • 15°18&#39;44&#34;E</span>
+            </header>
+
+            <div class="flex items-center gap-gutter-lg">
+              <div class="relative w-24 h-24 shrink-0 flex items-center justify-center">
+                <svg viewBox="0 0 100 100" class="w-24 h-24" aria-hidden="true">
+                  <circle cx="50" cy="50" r="44" fill="none" stroke="currentColor" class="text-light-outline dark:text-dark-outline" stroke-width="2"></circle>
+                  <circle cx="50" cy="50" r="28" fill="none" stroke="currentColor" class="text-light-outline dark:text-dark-outline" stroke-width="1" stroke-dasharray="3 3"></circle>
+                  <circle cx="50" cy="24" r="5" fill="#EF4444"></circle>
+                  <circle cx="50" cy="24" r="9" fill="none" stroke="#EF4444" stroke-width="1.5"></circle>
+                  <g transform="rotate(42 50 50)">
+                    <polygon points="50,22 56,54 50,48 44,54" fill="#06B6D4"></polygon>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="flex-1 flex flex-col gap-gutter-sm">
+                <div class="flex items-baseline justify-between border-b border-light-outline dark:border-dark-outline pb-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-error dark:text-dark-error">MENACE NORD</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-error dark:text-dark-error">12 m N</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Camp de Base</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface dark:text-dark-on-surface">1.4 km</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Hélisurface évac.</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-warning dark:text-dark-warning">3.8 km</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </div>
+
+      <!-- Right / Lateral Column -->
+      <aside class="lg:col-span-4 flex flex-col gap-gutter-lg" aria-label="Interopérabilité robots">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant">ACTIONS ROBOTS</h2>
+          <a href="../cockpit-survie/CockpitSurvie.html" class="text-light-primary dark:text-dark-primary font-label text-label-sm uppercase underline">ÉTAT NOMINAL</a>
+        </div>
+
+        <!-- QrX16 Emergency Recall Card -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-[24px] text-light-primary dark:text-dark-primary" aria-hidden="true">smart_toy</span>
+              <div>
+                <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface dark:text-dark-on-surface">QrX16 • Mule 4x4</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-warning dark:text-dark-warning">En attente d&#39;ordre</p>
+              </div>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-success dark:text-dark-success">84%</span>
+          </header>
+
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Charge utile</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums text-light-on-surface dark:text-dark-on-surface">68 kg</span>
+          </div>
+
+          <footer>
+            <button type="button" data-component-id="button-emergency" data-component-type="button" data-component-variant="destructive" class="min-h-12 w-full px-4 py-3 rounded bg-light-error dark:bg-dark-error text-light-on-error dark:text-dark-on-error font-label uppercase inline-flex items-center justify-center gap-2">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">emergency_home</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">RAPPEL AUTOMATIQUE VERS HÉLISURFACE</span>
+            </button>
+          </footer>
+        </article>
+      </aside>
+
+    </main>
+
+    <!-- Fixed 3-Tab Bottom Navigation -->
+    <nav class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container dark:bg-dark-surface-container border-t border-light-outline dark:border-dark-outline px-gutter-md py-gutter-sm" aria-label="Navigation principale">
+      <div class="max-w-md mx-auto grid grid-cols-3 gap-gutter-sm">
+        <a href="../cockpit-survie/CockpitSurvie.html" aria-current="page" class="min-h-12 px-2 py-1.5 rounded bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container border border-light-error dark:border-dark-error flex flex-col items-center justify-center gap-1">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">warning</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">SURVIE</span>
+        </a>
+        <a href="../checklist-paquetage/ChecklistPaquetage.html" class="min-h-12 px-2 py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant flex flex-col items-center justify-center gap-1">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">checklist</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">PAQUETAGE</span>
+        </a>
+        <a href="../star-command/StarCommand.html" class="min-h-12 px-2 py-1.5 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant flex flex-col items-center justify-center gap-1">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">satellite_alt</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">STAR CMD</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function setDisplayMode(mode) {
+      document.body.setAttribute('data-mode', mode);
+      document.documentElement.classList.toggle('dark', mode !== 'light');
+      document.querySelectorAll('[data-mode-btn]').forEach(function (btn) {
+        var active = btn.getAttribute('data-mode-btn') === mode;
+        btn.className = active
+          ? 'min-h-12 px-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label flex items-center justify-center gap-1.5 transition-colors duration-state-change'
+          : 'min-h-12 px-2 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface font-label flex items-center justify-center gap-1.5 transition-colors duration-state-change';
+      });
+    }
+  </script>
+
+
+</body></html>
