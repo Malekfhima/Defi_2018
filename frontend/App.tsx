@@ -19,6 +19,7 @@ import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
+import { AudioView } from './src/components/AudioView';
 import { BottomNav } from './src/components/BottomNav';
 import { ChecklistPaquetageView } from './src/components/ChecklistPaquetageView';
 import { CockpitSurvieView } from './src/components/CockpitSurvieView';
@@ -232,6 +233,8 @@ function AppShell() {
             onToggleCampProtocol={handleToggleCampProtocol}
           />
         )}
+
+        {activeTab === 'audio' && <AudioView theme={theme} />}
 
         {activeTab === 'star-cmd' && (
           <StarCommandView

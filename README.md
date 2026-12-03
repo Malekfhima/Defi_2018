@@ -132,6 +132,9 @@ pointer vers une API HTTPS joignable depuis les appareils.
   environnementale, radar GPS, rappel de la mule `QrX16`, sentinelle `CH2019`.
 - **Paquetage** : profils `Sortie courte (4h)` / `Raid QrX16 (4j)`, jauge de
   conformité, double validation du paquetage, protocoles de camp.
+- **Audio** : lecture des MP3 de l'appareil (bibliothèque audio Android via
+  `READ_MEDIA_AUDIO`, sélecteur de fichiers système sur iOS et web) avec
+  permissions demandées au runtime.
 - **Star Command** : biométrie automatique, capteur anti-malaise avec compte à
   rebours SOS, flux satellite et synchronisation QG.
 

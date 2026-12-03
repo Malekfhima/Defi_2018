@@ -29,6 +29,7 @@ export function BottomNav({
   const tabs: { id: NavTab; label: string; icon: IconName }[] = [
     { id: 'survie', label: 'SURVIE', icon: isCritical ? 'alert' : 'compass-outline' },
     { id: 'paquetage', label: 'PAQUETAGE', icon: 'format-list-checks' },
+    { id: 'audio', label: 'AUDIO', icon: 'music-note' },
     { id: 'star-cmd', label: 'STAR CMD', icon: 'satellite-variant' },
   ];
 

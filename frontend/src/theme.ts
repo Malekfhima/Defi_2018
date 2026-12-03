@@ -4,7 +4,7 @@ export type DisplayMode = 'dark' | 'light' | 'low-load';
 
 export type CockpitAlertState = 'nominal' | 'critical';
 
-export type NavTab = 'survie' | 'paquetage' | 'star-cmd';
+export type NavTab = 'survie' | 'paquetage' | 'audio' | 'star-cmd';
 
 export type MissionProfileId = 'short' | 'raid';
 
